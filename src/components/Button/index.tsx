@@ -16,7 +16,7 @@ export const Button = ({
   href,
 }: ButtonProps) => {
   const buttonStyles = {
-    base: 'flex justify-center items-center w-40 border-2 p-2 rounded-full font-bold shadow-2xl shadow-black cursor-pointer',
+    base: 'flex justify-center items-center w-42 border-2 p-2 rounded-full font-bold shadow-2xl shadow-black cursor-pointer',
     variant: {
       primary:
         'bg-transparent border-accent hover:bg-accent transition-colors duration-300 ease-in-out',

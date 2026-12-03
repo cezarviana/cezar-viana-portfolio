@@ -1,13 +1,18 @@
 import { styles } from '../../styles/styles'
-import { ProjectsDone } from './projects'
 import neuromancerImg from '../../assets/images/neuromancer.gif'
 import neuromancerVisorImg from '../../assets/images/neuromancer-visor.gif'
 import { useEffect, useRef, useState } from 'react'
 import { Button } from '../Button'
 import { motion } from 'motion/react'
-import { motionListVariants, xMotionItemVariants } from '#/utils/motion-variants'
+import {
+  motionListVariants,
+  xMotionItemVariants,
+} from '#/utils/motion-variants'
+import { useLanguage } from '../Languages'
 
 export const Projects = () => {
+  const { translations } = useLanguage()
+
   const [hasEntered, setHasEntered] = useState(false)
   const [showProjects, setShowProjects] = useState(true)
   const [animationKey, setAnimationKey] = useState(0)
@@ -41,7 +46,7 @@ export const Projects = () => {
         id="projects"
       >
         <div className="flex items-center justify-start w-full p-10 snap-center">
-          <h2 className={`${styles.titles} text-yellow-bright`}>Projects</h2>
+          <h2 className={`${styles.titles} text-yellow-bright`}>{translations.projects.title}</h2>
         </div>
         <div className="relative flex items-start justify-center w-full min-h-screen px-10 py-6">
           {hasEntered && !showProjects && (
@@ -63,7 +68,7 @@ export const Projects = () => {
                 whileInView="visible"
                 viewport={{ once: false, amount: 0.3 }}
               >
-                {ProjectsDone.map((site) => (
+                {Object.values(translations.projects.items).map((site) => (
                   <motion.li
                     key={site.link}
                     variants={xMotionItemVariants}
@@ -75,13 +80,12 @@ export const Projects = () => {
                       alt={site.title}
                       className="h-full w-full object-contain transition-transform duration-300 ease-in-out group-hover:scale-105 p-2"
                     />
-
                     <div className="absolute inset-0 flex flex-col justify-center gap-4 bg-black/85 p-6 text-white text-center opacity-0 transition-opacity duration-300 group-hover:opacity-100">
                       <h3 className={styles.subtitles}>{site.title}</h3>
-                      <p className="line-clamp-3">{site.description}</p>
+                      <p>{site.description}</p>
                       <div className="flex justify-center items-center">
                         <Button variant="primary" size="md" href={site.link}>
-                          Visit Site {`>`}{' '}
+                          {translations.projects.visitSite} {'>'}
                         </Button>
                       </div>
                     </div>

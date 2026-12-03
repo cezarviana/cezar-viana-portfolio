@@ -4,6 +4,7 @@ import gmailImg from '../../assets/social/graffiti-gmail.png'
 import linkedinImg from '../../assets/social/graffiti-linkedin.png'
 import githubImg from '../../assets/social/graffiti-github.png'
 import cyberWallImg from '../../assets/images/cyberpunk-wall(1).jpg'
+import { useLanguage } from '../Languages'
 
 export const Contact = () => {
   interface contacts {
@@ -11,6 +12,8 @@ export const Contact = () => {
     image: string
     link: string
   }
+
+  const { translations } = useLanguage()
 
   const contacts: contacts[] = [
     {
@@ -37,16 +40,16 @@ export const Contact = () => {
         style={{ backgroundImage: `url("${cyberWallImg}")` }}
         id="contact"
       >
-    <div className="w-full px-10 py-4">
-  <h2 className={`${styles.titles} text-white edgerunners-color-cycle`}>
-    Contact
-  </h2>
-</div>
+        <div className="w-full px-10 py-4">
+          <h2 className={`${styles.titles} text-white edgerunners-color-cycle`}>
+            {translations.contact.title}
+          </h2>
+        </div>
 
         <div className="flex w-full p-6 h-[60vh]">
           <ul className="flex items-center justify-center gap-8 w-full">
             {contacts.map((contact) => (
-                <a
+              <a
                 href={contact.link}
                 target="_blank"
                 rel="noopener noreferrer"
@@ -70,14 +73,13 @@ export const Contact = () => {
             ))}
           </ul>
         </div>
-          <div className="flex items-end justify-center w-full top-0 left-0 h-[10vh]">
-
-            <img
-              src={edgerunnersImg}
-              alt="Edgerunners image"
-              className="w-37 left-64 mb-4 rounded-2xl object-contain edgerunners-color-cycle"
-            />
-          </div>
+        <div className="flex items-end justify-center w-full top-0 left-0 h-[10vh]">
+          <img
+            src={edgerunnersImg}
+            alt="Edgerunners image"
+            className="w-37 left-64 mb-4 rounded-2xl object-contain edgerunners-color-cycle"
+          />
+        </div>
       </section>
     </>
   )

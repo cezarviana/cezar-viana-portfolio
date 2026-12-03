@@ -1,15 +1,17 @@
 import { useState } from 'react'
-import { Link } from '@tanstack/react-router'
-import type { NavLink } from '../NavBar'
+import type { NavLink } from '../NavBar/navBar'
 import { styles } from '../../styles/styles'
 import { MenuBurger, MenuClose } from '../SvgIcons'
+import { Languages, useLanguage } from '../Languages'
 
 interface MenuMobileProps {
   navLinks: NavLink[]
 }
 
+
 export const MenuMobile = ({ navLinks }: MenuMobileProps) => {
   const [menuIsOpen, setMenuIsOpen] = useState<boolean>(false)
+  const { translations } = useLanguage()
 
   return (
     <>
@@ -54,13 +56,14 @@ export const MenuMobile = ({ navLinks }: MenuMobileProps) => {
           {navLinks.map((link) => (
             <a
               href={link.href}
-              key={link.name}
+              key={link.label}
               className={styles.navLinks}
               onClick={() => setMenuIsOpen(false)}
-            >
-              {link.name}
+              >
+              {translations.nav[link.label]}
             </a>
           ))}
+          <Languages />
         </ul>
       </div>
     </>

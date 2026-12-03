@@ -1,8 +1,12 @@
 import Typewriter from 'typewriter-effect'
 import { MatrixAnimation } from '../../utils/matrix-animation'
 import { Button } from '../Button'
+import { useLanguage } from '../Languages'
 
 export const Hero = () => {
+ const { translations } = useLanguage()
+
+
   return (
     <section className="flex items-center justify-center relative isolate h-screen overflow-hidden">
       <MatrixAnimation />
@@ -38,10 +42,10 @@ export const Hero = () => {
         </h2>
         <div className="flex gap-4 lg:gap-10 items-center justify-center bottom-0">
           <Button variant="primary" size="md" href="#resume">
-            Resume
+            {translations.hero.button1}
           </Button>
           <Button variant="primary" size="md" href="#projects" target='_self'>
-            Projects
+           {translations.hero.button2}
           </Button>
         </div>
       </div>

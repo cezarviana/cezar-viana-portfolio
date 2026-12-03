@@ -1,9 +1,10 @@
 import { styles } from '../../styles/styles'
 import { UnicornOrigami } from '../UnicornOrigami'
-
+import { useLanguage } from '../Languages'
 
 export const About = () => {
-  
+  const { translations } = useLanguage()
+
   return (
     <>
       <section
@@ -12,52 +13,36 @@ export const About = () => {
       >
         <div className="flex items-start w-full p-10 snap-center">
           <h2 className={`${styles.titles} text-orange-dark`}>
-            About
+            {translations.about.title}
           </h2>
         </div>
         <div className="flex flex-col gap-4 w-[90vw] md:w-[70vw] p-10 md:text-[18px] bg-gray-very-dark/70 rounded-2xl shadow-lg shadow-replicant-eyes">
           <div className="flex flex-col gap-4 justify-center items-center indent-6 md:indent-8">
             <p>
-              Hi! I am{' '}
-              <span className="text-orange-dark font-bold">Cezar Viana</span>.
-            </p>
-            <p>
-              I am a{' '}
+              {translations.about.paragraphs[0][0].text}{' '}
               <span className="text-orange-dark font-bold">
-                Front End Developer
+                {translations.about.paragraphs[0][1].text}
               </span>
-              .
+              {translations.about.paragraphs[0][2].text}
             </p>
             <p>
-              I have always been passionate and curious about technology. As
-              this passion aligned with new opportunities, I decided to
-              transition my career into software development and programming. I
-              am really enjoying this new career path, and every step along the
-              way has been deeply rewarding!
-            </p>
-
-            <p>
-              I am fully dedicated to the web development field and have built
-              projects using front-end technologies such as
+              {translations.about.paragraphs[1][0].text}{' '}
               <span className="text-orange-dark font-bold">
-                {` `}HTML, CSS, Tailwind, JavaScript, React and Clean Code
-                practices
+                {translations.about.paragraphs[1][1].text}
               </span>
-              . My goal is to continuously expand my knowledge and apply it to
-              create effective solutions and improvements, contributing
-              positively to my team and the company while growing as a
-              developer.
+              {translations.about.paragraphs[1][2].text}
             </p>
+            <p>{translations.about.paragraphs[2][0].text}</p>
             <p>
-              I am looking to join a company that values innovation,
-              collaboration, and continuous learning and am confident that my
-              enthusiasm and drive will help me succeed in any role that
-              leverages my passion for technology.
+              {translations.about.paragraphs[3][0].text}
+              <span className="text-orange-dark font-bold">
+                {` `}
+                {translations.about.paragraphs[3][1].text}
+              </span>
+              {translations.about.paragraphs[3][2].text}
             </p>
-            <p>
-              I love watching movies, playing games, reading books and comics
-              and practicing martial arts.{' '}
-            </p>
+            <p>{translations.about.paragraphs[4][0].text}</p>
+            <p>{translations.about.paragraphs[5][0].text} </p>
             <p>🎥👾🎮📖📚🙇</p>
           </div>
         </div>
