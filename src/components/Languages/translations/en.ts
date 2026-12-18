@@ -13,6 +13,7 @@ export const en: Messages = {
   hero: {
     button1: 'Resume',
     button2: 'Projects',
+    resume: assets.resumes.en,
   },
   about: {
     title: 'About',

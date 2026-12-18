@@ -13,6 +13,8 @@ import javascript from '#/assets/tech/javascript.png'
 import react from '#/assets/tech/reactjs.png'
 import tailwind from '#/assets/tech/tailwind.png'
 import git from '#/assets/tech/git.png'
+import resumeEN from '#/assets/resume/2026-resume-EN.pdf'
+import resumePTBR from '#/assets/resume/2026-resume-PT-BR.pdf'
 
 export const assets = {
   flags: {
@@ -33,5 +35,9 @@ export const assets = {
     react,
     tailwind,
     git,
+  },
+  resumes: {
+    en: resumeEN,
+    ptBR: resumePTBR,
   },
 }

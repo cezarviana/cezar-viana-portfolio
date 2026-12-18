@@ -13,6 +13,7 @@ export const ptBR: Messages = {
   hero: {
     button1: 'Currículo',
     button2: 'Projetos',
+    resume: assets.resumes.ptBR,
   },
   about: {
     title: 'Sobre',

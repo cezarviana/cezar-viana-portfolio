@@ -72,7 +72,7 @@ export const Projects = () => {
                   <motion.li
                     key={site.link}
                     variants={xMotionItemVariants}
-                    className="bg-black group relative flex flex-col w-100 h-80 lg:h-60 mb-8 overflow-hidden rounded-2xl shadow-2xl shadow-black"
+                    className="bg-black group relative flex flex-col w-100 h-80 lg:h-70 mb-8 overflow-hidden rounded-2xl shadow-2xl shadow-black"
                     style={{ background: site.background }}
                   >
                     <img

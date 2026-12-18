@@ -17,6 +17,7 @@ export interface Messages {
   hero: {
     button1: string
     button2: string
+    resume: string
   }
   about: {
     title: string
