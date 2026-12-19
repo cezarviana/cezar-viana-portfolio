@@ -68,7 +68,7 @@ export const Projects = () => {
                 variants={motionListVariants}
                 initial="hidden"
                 whileInView="visible"
-                viewport={{ once: false, amount: 0.3 }}
+                viewport={{ once: false, amount: 0.2 }}
               >
                 {Object.entries(translations.projects.items).map(([projectId, site]) => (
                   <motion.li
