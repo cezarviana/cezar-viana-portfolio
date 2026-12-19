@@ -1,7 +1,7 @@
 import brFlag from '#/assets/flags/brazil.svg'
 import usFlag from '#/assets/flags/united-states.svg'
 
-import genbukan from '#/assets/sites/genbukan-mon-kanji.png'
+import genbukan from '#/assets/sites/genbukan-mon.png'
 import syntaxwear from '#/assets/sites/syntaxwear.png'
 import sneakers from '#/assets/sites/sneakers-white-and-black.jpg'
 import studioGhibli from '#/assets/sites/studio-ghibli.png'
@@ -17,7 +17,6 @@ import tailwind from '#/assets/tech/tailwind.png'
 import git from '#/assets/tech/git.png'
 import resumeEN from '#/assets/resume/2026-resume-EN.pdf'
 import resumePTBR from '#/assets/resume/2026-resume-PT-BR.pdf'
-
 
 export const assets = {
   flags: {
