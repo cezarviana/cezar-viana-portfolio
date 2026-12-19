@@ -55,11 +55,15 @@ export const MenuMobile = ({ navLinks }: MenuMobileProps) => {
         <ul className="flex h-[calc(100%_-_140px)] flex-col gap-5 overflow-y-auto px-6 py-4 font-bold scrollbar-hide">
           {navLinks.map((link) => (
             <a
-              href={link.href}
+              href={
+                link.label === 'resume' ? translations.hero.resume : link.href
+              }
               key={link.label}
               className={styles.navLinks}
+              target={link.label === 'resume' ? '_blank' : undefined}
+              rel={link.label === 'resume' ? 'noopener noreferrer' : undefined}
               onClick={() => setMenuIsOpen(false)}
-              >
+            >
               {translations.nav[link.label]}
             </a>
           ))}

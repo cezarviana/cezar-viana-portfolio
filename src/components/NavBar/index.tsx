@@ -1,4 +1,3 @@
-import { Link } from '@tanstack/react-router'
 import { styles } from '../../styles/styles'
 import { MenuMobile } from '../MenuMobile'
 import { ClosingTag } from '../SvgIcons'
@@ -22,7 +21,15 @@ export const NavBar = () => {
         </div>
         <ul className="hidden md:flex justify-between gap-4 lg:gap-8 ">
           {navLinks.map((link) => (
-            <a href={link.href} key={link.label} className={styles.navLinks}>
+            <a
+              href={
+                link.label === 'resume' ? translations.hero.resume : link.href
+              }
+              key={link.label}
+              className={styles.navLinks}
+              target={link.label === 'resume' ? '_blank' : undefined}
+              rel={link.label === 'resume' ? 'noopener noreferrer' : undefined}
+            >
               {translations.nav[link.label]}
             </a>
           ))}
@@ -33,7 +40,13 @@ export const NavBar = () => {
       <nav>
         <ul className="flex gap-4 md:gap-10 items-center">
           <li className="hidden lg:block">
-            <Link to="/">Resume</Link>
+            <a
+              href={translations.hero.resume}
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              {translations.nav.resume}
+            </a>
           </li>
         </ul>
       </nav>
