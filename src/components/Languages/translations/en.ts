@@ -68,6 +68,14 @@ export const en: Messages = {
         link: 'https://genbukanbrasil.vercel.app/',
         image: assets.projects.genbukan,
       },
+      syntaxwear: {
+        title: 'SyntaxWear',
+        description:
+          'Built a responsive online storefront featuring a product catalog, category navigation, product detail views, and a shopping cart, applying componentization and static typing with TypeScript.',
+        link: 'https://syntax-wear-app-black.vercel.app/',
+        image: assets.projects.syntaxwear,
+        background: `url("${assets.projects.sneakers}") center / cover no-repeat`,
+      },
       ghibli: {
         title: 'Studio Ghibli',
         description:

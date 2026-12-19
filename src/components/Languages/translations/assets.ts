@@ -2,6 +2,8 @@ import brFlag from '#/assets/flags/brazil.svg'
 import usFlag from '#/assets/flags/united-states.svg'
 
 import genbukan from '#/assets/sites/genbukan-mon-kanji.png'
+import syntaxwear from '#/assets/sites/syntaxwear.png'
+import sneakers from '#/assets/sites/sneakers-white-and-black.jpg'
 import studioGhibli from '#/assets/sites/studio-ghibli.png'
 import sistemasRpg from '#/assets/sites/sistemas-rpg.png'
 import atletasParalimpicos from '#/assets/sites/jogos-paralimpicos.png'
@@ -23,6 +25,8 @@ export const assets = {
   },
   projects: {
     genbukan,
+    syntaxwear,
+    sneakers,
     studioGhibli,
     sistemasRpg,
     atletasParalimpicos,

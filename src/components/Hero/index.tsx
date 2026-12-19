@@ -2,8 +2,6 @@ import Typewriter from 'typewriter-effect'
 import { MatrixAnimation } from '../../utils/matrix-animation'
 import { Button } from '../Button'
 import { useLanguage } from '../Languages'
-import resumePdfEn from '../../assets/resume/2026-resume-EN.pdf'
-import resumePdfPtBr from '../../assets/resume/2026-resume-PT-BR.pdf'
 
 export const Hero = () => {
   const { translations } = useLanguage()

@@ -46,7 +46,9 @@ export const Projects = () => {
         id="projects"
       >
         <div className="flex items-center justify-start w-full p-10 snap-center">
-          <h2 className={`${styles.titles} text-yellow-bright`}>{translations.projects.title}</h2>
+          <h2 className={`${styles.titles} text-yellow-bright`}>
+            {translations.projects.title}
+          </h2>
         </div>
         <div className="relative flex items-start justify-center w-full min-h-screen px-10 py-6">
           {hasEntered && !showProjects && (
@@ -62,13 +64,13 @@ export const Projects = () => {
           {showProjects && (
             <div className="w-full px-10">
               <motion.ul
-                className="flex flex-wrap items-center justify-around gap-6 w-full"
+                className="flex flex-wrap items-center justify-around gap-6 lg:gap-14 w-full"
                 variants={motionListVariants}
                 initial="hidden"
                 whileInView="visible"
                 viewport={{ once: false, amount: 0.3 }}
               >
-                {Object.values(translations.projects.items).map((site) => (
+                {Object.entries(translations.projects.items).map(([projectId, site]) => (
                   <motion.li
                     key={site.link}
                     variants={xMotionItemVariants}
@@ -78,11 +80,15 @@ export const Projects = () => {
                     <img
                       src={site.image}
                       alt={site.title}
-                      className="h-full w-full object-contain transition-transform duration-300 ease-in-out group-hover:scale-105 p-2"
+                      className={`h-full w-full object-contain transition-transform duration-300 ease-in-out group-hover:scale-105 p-2 ${
+                        projectId === 'syntaxwear'
+                          ? 'max-h-[40%] max-w-[60%] self-center'
+                          : ''
+                      }`}
                     />
                     <div className="absolute inset-0 flex flex-col justify-center gap-4 bg-black/85 p-6 text-white text-center opacity-0 transition-opacity duration-300 group-hover:opacity-100">
                       <h3 className={styles.subtitles}>{site.title}</h3>
-                      <p>{site.description}</p>
+                      <p className="line-clamp-6">{site.description}</p>
                       <div className="flex justify-center items-center">
                         <Button variant="primary" size="md" href={site.link}>
                           {translations.projects.visitSite} {'>'}

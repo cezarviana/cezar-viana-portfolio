@@ -68,6 +68,14 @@ export const ptBR: Messages = {
         link: 'https://genbukanbrasil.vercel.app/',
         image: assets.projects.genbukan,
       },
+      syntaxwear: {
+        title: 'SyntaxWear',
+        description:
+          'Construí uma vitrine virtual responsiva com catálogo de produtos, navegação por categorias, visualização de detalhes e carrinho de compras, aplicando componentização e tipagem estática com TypeScript.',
+        link: 'https://syntax-wear-app-black.vercel.app/',
+        image: assets.projects.syntaxwear,
+        background: `url("${assets.projects.sneakers}") center / cover no-repeat`,
+      },
       ghibli: {
         title: 'Studio Ghibli',
         description:
