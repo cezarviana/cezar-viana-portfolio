@@ -2,10 +2,10 @@ import { Link } from '@tanstack/react-router'
 import { styles } from '../../styles/styles'
 import { MenuMobile } from '../MenuMobile'
 import { ClosingTag } from '../SvgIcons'
-import { navLinks } from './navBar'
+import { navLinks } from './NavBar'
 import { Languages, useLanguage } from '../Languages'
 
-export const Navbar = () => {
+export const NavBar = () => {
   const { translations } = useLanguage()
 
   return (

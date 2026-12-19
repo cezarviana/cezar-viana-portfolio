@@ -1,5 +1,5 @@
 import { useState } from 'react'
-import type { NavLink } from '../NavBar/navBar'
+import type { NavLink } from '../NavBar/NavBar'
 import { styles } from '../../styles/styles'
 import { MenuBurger, MenuClose } from '../SvgIcons'
 import { Languages, useLanguage } from '../Languages'
