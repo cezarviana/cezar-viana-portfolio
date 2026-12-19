@@ -18,6 +18,7 @@ import git from '#/assets/tech/git.png'
 import resumeEN from '#/assets/resume/2026-resume-EN.pdf'
 import resumePTBR from '#/assets/resume/2026-resume-PT-BR.pdf'
 
+
 export const assets = {
   flags: {
     brazil: brFlag,
