@@ -62,6 +62,8 @@ export const en: Messages = {
   projects: {
     title: 'Projects',
     visitSite: 'Visit site',
+    viewDetails: 'View details',
+    closeDetails: 'X',
     items: {
       genbukan: {
         title: 'Genbukan Iaido',

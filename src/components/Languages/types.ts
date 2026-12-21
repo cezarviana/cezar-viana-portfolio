@@ -26,6 +26,8 @@ export interface Messages {
   projects: {
     title: string
     visitSite: string
+    viewDetails: string
+    closeDetails: string
     items: Record<
       string,
       {

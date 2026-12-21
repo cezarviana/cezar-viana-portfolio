@@ -62,6 +62,8 @@ export const ptBR: Messages = {
   projects: {
     title: 'Projetos',
     visitSite: 'Visitar site',
+    viewDetails: 'Ver detalhes',
+    closeDetails: 'X',
     items: {
       genbukan: {
         title: 'Genbukan Iaido',

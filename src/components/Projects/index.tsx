@@ -16,6 +16,7 @@ export const Projects = () => {
   const [hasEntered, setHasEntered] = useState(false)
   const [showProjects, setShowProjects] = useState(true)
   const [animationKey, setAnimationKey] = useState(0)
+  const [openProjectId, setOpenProjectId] = useState<string | null>(null)
   const sectionRef = useRef<HTMLElement>(null)
   const isInViewRef = useRef(false)
 
@@ -70,33 +71,63 @@ export const Projects = () => {
                 whileInView="visible"
                 viewport={{ once: false, amount: 0.3 }}
               >
-                {Object.entries(translations.projects.items).map(([projectId, site]) => (
-                  <motion.li
-                    key={site.link}
-                    variants={xMotionItemVariants}
-                    className="bg-black group relative flex flex-col w-100 h-80 lg:h-70 mb-8 overflow-hidden rounded-2xl shadow-2xl shadow-black"
-                    style={{ background: site.background }}
-                  >
-                    <img
-                      src={site.image}
-                      alt={site.title}
-                      className={`h-full w-full object-contain transition-transform duration-300 ease-in-out group-hover:scale-105 p-2 ${
-                        projectId === 'syntaxwear'
-                          ? 'max-h-[40%] max-w-[60%] self-center'
-                          : ''
-                      }`}
-                    />
-                    <div className="absolute inset-0 flex flex-col justify-center gap-4 bg-black/85 p-6 text-white text-center opacity-0 transition-opacity duration-300 group-hover:opacity-100">
-                      <h3 className={styles.subtitles}>{site.title}</h3>
-                      <p className="line-clamp-6">{site.description}</p>
-                      <div className="flex justify-center items-center">
-                        <Button variant="primary" size="md" href={site.link}>
-                          {translations.projects.visitSite} {'>'}
-                        </Button>
-                      </div>
-                    </div>
-                  </motion.li>
-                ))}
+                {Object.entries(translations.projects.items).map(
+                  ([projectId, site]) => {
+                    const isOpen = openProjectId === projectId
+
+                    return (
+                      <motion.li
+                        key={site.link}
+                        variants={xMotionItemVariants}
+                        className="bg-black group relative flex flex-col w-100 h-80 lg:h-70 mb-8 overflow-hidden rounded-2xl shadow-2xl shadow-black"
+                        style={{ background: site.background }}
+                      >
+                        <img
+                          src={site.image}
+                          alt={site.title}
+                          className={`h-full w-full object-contain transition-transform duration-300 ease-in-out group-hover:scale-105 p-2 ${
+                            projectId === 'syntaxwear'
+                              ? 'max-h-[40%] max-w-[60%] self-center'
+                              : ''
+                          }`}
+                        />
+                        <button
+                          type="button"
+                          className="absolute right-3 top-3 z-20 rounded bg-black/80 px-3 py-1 text-white lg:hidden opacity-50"
+                          aria-expanded={isOpen}
+                          aria-controls={`project-details-${projectId}`}
+                          onClick={() =>
+                            setOpenProjectId(isOpen ? null : projectId)
+                          }
+                        >
+                          {isOpen
+                            ? translations.projects.closeDetails
+                            : translations.projects.viewDetails}
+                        </button>
+                        <div
+                          id={`project-details-${projectId}`}
+                          className={`absolute inset-0 z-10 flex flex-col justify-center gap-4 bg-black/85 p-6 text-center text-white transition-opacity duration-300 ${
+                            isOpen
+                              ? 'pointer-events-auto opacity-100'
+                              : 'pointer-events-none opacity-0 md:group-hover:pointer-events-auto md:group-hover:opacity-100'
+                          }`}
+                        >
+                          <h3 className={styles.subtitles}>{site.title}</h3>
+                          <p className="line-clamp-6">{site.description}</p>
+                          <div className="flex justify-center items-center">
+                            <Button
+                              variant="primary"
+                              size="md"
+                              href={site.link}
+                            >
+                              {translations.projects.visitSite} {'>'}
+                            </Button>
+                          </div>
+                        </div>
+                      </motion.li>
+                    )
+                  },
+                )}
               </motion.ul>
             </div>
           )}
