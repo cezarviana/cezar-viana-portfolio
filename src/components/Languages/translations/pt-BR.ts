@@ -53,7 +53,9 @@ export const ptBR: Messages = {
           text: 'Desenvolvedor Front-End Júnior',
           emphasis: true,
         },
-        { text: ' para escrever código limpo, evoluir tecnicamente ao lado do time e construir soluções web bem estruturadas. Quando não estou programando, provavelmente estou praticando arte marcial, jogando, lendo livros e quadrinhos ou assistindo a um bom filme.' },
+        {
+          text: ' para escrever código limpo, evoluir tecnicamente ao lado do time e construir soluções web bem estruturadas. Quando não estou programando, provavelmente estou praticando artes marciais, jogando, lendo livros e quadrinhos ou assistindo a um bom filme.',
+        },
       ],
     ],
   },
@@ -64,7 +66,7 @@ export const ptBR: Messages = {
       genbukan: {
         title: 'Genbukan Iaido',
         description:
-          'A Genbukan é uma organização real de artes marciais japonesas, dedicada ao Iaido (esgrima tradicional japonesa), no Brasil. Notícias, pesquisas, artigos e muito mais.',
+          'Criei do zero — do design à programação — o portal oficial da organização no Brasil, estruturando layout responsivo, navegação e seções de notícias, artigos e pesquisas em HTML, CSS e JavaScript.',
         link: 'https://genbukanbrasil.vercel.app/',
         image: assets.projects.genbukan,
       },
@@ -79,7 +81,7 @@ export const ptBR: Messages = {
       ghibli: {
         title: 'Studio Ghibli',
         description:
-          'Este projeto é uma aplicação React + TypeScript que utiliza a API pública do Studio Ghibli para exibir um catálogo moderno e interativo de filmes.',
+          'Desenvolvi do zero o layout e toda a programação desta aplicação em React e TypeScript, integrando a API pública do Studio Ghibli para criar um catálogo moderno, responsivo e interativo.',
         link: 'https://cezarviana.github.io/studio-ghibli-api/',
         image: assets.projects.studioGhibli,
         background:
@@ -88,7 +90,7 @@ export const ptBR: Messages = {
       sistemaRPG: {
         title: 'Sistemas de RPG',
         description:
-          'Sistemas de RPG é um projeto front-end desenvolvido como uma enciclopédia interativa de sistemas de RPG de mesa (Role-Playing Game).',
+          'Concebi o design e escrevi todo o código desta enciclopédia interativa de RPG de mesa, estruturando dados em JSON, busca dinâmica e interface responsiva em HTML, CSS e JavaScript.',
         link: 'https://cezarviana.github.io/sistemas-de-rpg/',
         image: assets.projects.sistemasRpg,
         background: 'hsl(28, 33%, 61%)',
@@ -96,7 +98,7 @@ export const ptBR: Messages = {
       atletasParalimpicos: {
         title: 'Atletas Paralímpicos',
         description:
-          'Este projeto é um repositório de atletas paralímpicos brasileiros que permite pesquisar por nome, esporte, cidade natal, biografia, conquistas e tags.',
+          'Criei e programei do zero este diretório interativo de atletas paralímpicos brasileiros em HTML, CSS e JavaScript, desenvolvendo toda a lógica de busca por nome, modalidade, cidade, conquistas e tags.',
         link: 'https://atletas-paralimpicos-phi.vercel.app/',
         image: assets.projects.atletasParalimpicos,
         background: 'hsl(212, 100%, 36%)',
@@ -104,7 +106,7 @@ export const ptBR: Messages = {
       Batlife: {
         title: 'Batlife',
         description:
-          'Batlife é um jogo interativo 2D estilo arcade desenvolvido com programação em blocos no Scratch para o Problem Set 0 do CS50 (Introdução à Ciência da Computação) de Harvard.',
+          'Criei toda a lógica, mecânicas, pontuação e fluxo de jogo do zero em programação visual (Scratch) para este arcade 2D desenvolvido no Problem Set 0 do Harvard CS50.',
         link: 'https://scratch.mit.edu/projects/1382953657/',
         image: assets.projects.batlife,
         background: 'hsl(191, 100%, 91%)',

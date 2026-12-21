@@ -50,7 +50,7 @@ export const en: Messages = {
           text: 'I am seeking a role as a ',
         },
         {
-          text: 'Front-End Developer Junior',
+          text: 'Junior Front-End Developer',
           emphasis: true,
         },
         {
@@ -66,7 +66,7 @@ export const en: Messages = {
       genbukan: {
         title: 'Genbukan Iaido',
         description:
-          'Genbukan is a real japanese martial arts organization of Iaido (traditional Japanese swordsmanship) in Brazil. News, research, articles and more.',
+          'Designed and coded from scratch the official Brazilian portal for this Japanese martial arts organization, building responsive layouts and sections for news, articles, and research with HTML, CSS, and JavaScript.',
         link: 'https://genbukanbrasil.vercel.app/',
         image: assets.projects.genbukan,
       },
@@ -81,7 +81,7 @@ export const en: Messages = {
       ghibli: {
         title: 'Studio Ghibli',
         description:
-          'This project is a React + TypeScript application that consumes the public Studio Ghibli API to display a modern and interactive catalog of films.',
+          'Created the UI and wrote all the code from scratch for this React and TypeScript application, integrating the public Studio Ghibli API into a modern, responsive, and interactive film catalog.',
         link: 'https://cezarviana.github.io/studio-ghibli-api/',
         image: assets.projects.studioGhibli,
         background:
@@ -90,7 +90,7 @@ export const en: Messages = {
       sistemaRPG: {
         title: 'Sistemas de RPG',
         description:
-          'Sistemas de RPG is a front-end project built as an interactive encyclopedia for tabletop RPG (Role-Playing Game) systems.',
+          'Designed and coded from scratch this interactive tabletop RPG encyclopedia, implementing JSON-driven data, dynamic filtering, and a responsive interface in HTML, CSS, and JavaScript.',
         link: 'https://cezarviana.github.io/sistemas-de-rpg/',
         image: assets.projects.sistemasRpg,
         background: 'hsl(28, 33%, 61%)',
@@ -98,7 +98,7 @@ export const en: Messages = {
       atletasParalimpicos: {
         title: 'Atletas Paralímpicos',
         description:
-          'This project is a repository of Brazilian Paralympic athletes allowing users to search by name, sport, birthplace, biography, achievements, and tags.',
+          'Designed and programmed from scratch this interactive directory of Brazilian Paralympic athletes using HTML, CSS, and JavaScript, building the search logic by name, sport, hometown, achievements, and tags.',
         link: 'https://atletas-paralimpicos-phi.vercel.app/',
         image: assets.projects.atletasParalimpicos,
         background: 'hsl(212, 100%, 36%)',
@@ -106,7 +106,7 @@ export const en: Messages = {
       Batlife: {
         title: 'Batlife',
         description:
-          "Batlife is an interactive 2D arcade-style game built using block-based programming in Scratch, for Harvard's CS50 (Introduction to Computer Science) Problem Set 0. ",
+          "Designed and built all game logic, mechanics, scoring, and state flow from scratch using visual block programming (Scratch) for this 2D arcade game created for Harvard CS50 Problem Set 0.",
         link: 'https://scratch.mit.edu/projects/1382953657/',
         image: assets.projects.batlife,
         background: 'hsl(191, 100%, 91%)',
