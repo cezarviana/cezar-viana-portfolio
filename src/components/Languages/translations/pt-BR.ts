@@ -26,34 +26,34 @@ export const ptBR: Messages = {
       [
         { text: 'Sou ' },
         { text: 'Desenvolvedor Front End', emphasis: true },
+        {
+          text: ' em transição de carreira, especializado em criar interfaces responsivas, acessíveis e componentizadas com ',
+        },
+        {
+          text: 'HTML5, CSS3, JavaScript, TypeScript, React e Tailwind CSS',
+          emphasis: true,
+        },
         { text: '.' },
       ],
       [
         {
-          text: 'Sempre fui apaixonado e curioso sobre a tecnologia. Como essa paixão se alinha com novas oportunidades, decidi transitar minha carreira para o desenvolvimento de software e programação. Estou realmente desfrutando dessa nova trajetória profissional, e cada passo ao longo do caminho tem sido profundamente recompensador!',
-        },
-      ],
-      [
-        {
-          text: 'Sou totalmente dedicado à área de desenvolvimento web e já desenvolvi projetos utilizando tecnologias front-end como ',
+          text: 'Antes de mergulhar no código, construí uma base sólida em comunicação, didática, disciplina, liderança e resolução de problemas atuando por 14 anos como Professor de Artes Marciais — competências que hoje levo diretamente para o trabalho em equipe e para a entrega de software. Como desenvolvedor autônomo, planejei e mantenho no ar o portal institucional da Genbukan Brasil Iaido, além de desenvolver projetos práticos de e-commerce e busca dinâmica de dados. Enquanto curso o ',
         },
         {
-          text: ' HTML, CSS, Tailwind, JavaScript, React e práticas de Clean Code',
+          text: 'Dev em Dobro (Full Stack) e o CS50 de Harvard',
           emphasis: true,
         },
-        {
-          text: '. Meu objetivo é expandir continuamente meus conhecimentos e aplicá-los na criação de soluções e melhorias eficazes, contribuindo positivamente com minha equipe e com a empresa enquanto cresço como desenvolvedor.',
-        },
+        { text: '.' },
       ],
       [
         {
-          text: 'Estou procurando entrar em uma empresa que valoriza inovação, colaboração e aprendizado contínuo e tenho confiança de que meu entusiasmo e minha motivação me ajudarão a ter sucesso em qualquer função que aproveite minha paixão pela tecnologia.',
+          text: 'Busco atuar como ',
         },
-      ],
-      [
         {
-          text: 'Adoro assistir a filmes e séries, jogar games, ler livros e histórias em quadrinhos e praticar artes marciais.',
+          text: 'Desenvolvedor Front-End Júnior',
+          emphasis: true,
         },
+        { text: ' para escrever código limpo, evoluir tecnicamente ao lado do time e construir soluções web bem estruturadas. Quando não estou programando, provavelmente estou praticando arte marcial, jogando, lendo livros e quadrinhos ou assistindo a um bom filme.' },
       ],
     ],
   },

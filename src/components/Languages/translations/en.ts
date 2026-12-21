@@ -19,40 +19,42 @@ export const en: Messages = {
     title: 'About',
     paragraphs: [
       [
-        { text: 'Hi! I am ' },
+        { text: "Hi! I'm " },
         { text: 'Cezar Viana', emphasis: true },
         { text: '.' },
       ],
       [
-        { text: 'I am a ' },
-        { text: 'Front End Developer', emphasis: true },
+        { text: 'A ' },
+        { text: 'Front-End Web Developer', emphasis: true },
+        {
+          text: ' focused on building responsive, accessible, and component-based interfaces with ',
+        },
+        {
+          text: 'HTML5, CSS3, JavaScript, TypeScript, React and Tailwind CSS',
+          emphasis: true,
+        },
         { text: '.' },
       ],
       [
         {
-          text: 'I have always been passionate and curious about technology. As this passion aligned with new opportunities, I decided to transition my career into software development and programming. I am really enjoying this new career path, and every step along the way has been deeply rewarding!',
+          text: 'Before diving into code, I built a strong foundation in communication, teaching, discipline, leadership, and problem-solving during my 14 years as a martial arts instructor — skills I now bring directly to teamwork and software delivery. As an independent developer, I planned and maintain the official Genbukan Brasil Iaido website, in addition to building practical e-commerce and dynamic data search projects. While taking ',
         },
+        {
+          text: 'Dev em Dobro (Full Stack) and Harvard’s CS50 courses',
+          emphasis: true,
+        },
+        { text: '.' },
       ],
       [
         {
-          text: 'I am fully dedicated to the web development field and have built projects using front-end technologies such as ',
+          text: 'I am seeking a role as a ',
         },
         {
-          text: ' HTML, CSS, Tailwind, JavaScript, React and Clean Code practices',
+          text: 'Front-End Developer Junior',
           emphasis: true,
         },
         {
-          text: '. My goal is to continuously expand my knowledge and apply it to create effective solutions and improvements, contributing positively to my team and the company while growing as a developer.',
-        },
-      ],
-      [
-        {
-          text: 'I am looking to join a company that values innovation, collaboration, and continuous learning and am confident that my enthusiasm and drive will help me succeed in any role that leverages my passion for technology.',
-        },
-      ],
-      [
-        {
-          text: 'I love watching movies and series, playing games, reading books and comics and practicing martial arts.',
+          text: ' to write clean code, grow technically alongside the team, and build well-structured web solutions. When I’m not coding, I’m probably practicing martial arts, playing games, reading books and comics, or watching a good movie.',
         },
       ],
     ],
